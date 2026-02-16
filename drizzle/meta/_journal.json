@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1770870547374,
+      "tag": "0000_faulty_inhumans",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1770870631528,
+      "tag": "0001_material_microchip",
+      "breakpoints": true
+    }
+  ]
+}
